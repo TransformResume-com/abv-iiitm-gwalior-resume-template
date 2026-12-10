@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/abv-iiitm-gwalior-resume-template?ref=github)
 
-![ABV-IIITM Gwalior Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a21461-bff2-72cc-acbe-32692c9c61fd/1796160722816.webp)
+![ABV-IIITM Gwalior Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a21461-bff2-72cc-acbe-32692c9c61fd/1796160722816.webp)
 
 [Download the sample PDF](abv-iiitm-gwalior-resume-template.pdf)
 
